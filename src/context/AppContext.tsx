@@ -27,7 +27,7 @@ import type {
 
 const STORAGE_KEY = 'seed2spec_app_state_v1';
 const LEGACY_STORAGE_KEY = 'briefready_app_state_v2';
-const API_URL = (import.meta.env.VITE_API_URL as string | undefined) || 'http://localhost:4000/api';
+const API_URL = (import.meta.env.VITE_API_URL as string | undefined) || '/api';
 
 export interface AuthUser {
   id: string;
