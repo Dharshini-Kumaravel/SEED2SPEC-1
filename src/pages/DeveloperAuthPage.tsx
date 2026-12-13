@@ -4,7 +4,7 @@ import { BrandLogo } from '../components/BrandLogo';
 import { useApp } from '../context/AppContext';
 import { isSupabaseConfigured, supabase } from '../lib/supabase';
 
-const API_URL = (import.meta.env.VITE_API_URL as string | undefined) || 'http://localhost:4000/api';
+const API_URL = (import.meta.env.VITE_API_URL as string | undefined) || '/api';
 
 export const DeveloperAuthPage: React.FC = () => {
   const { loginUser, setPage } = useApp();
