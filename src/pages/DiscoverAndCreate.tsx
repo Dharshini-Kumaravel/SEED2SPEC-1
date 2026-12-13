@@ -26,8 +26,7 @@ const CATEGORIES = [
 ];
 
 const LANGUAGES = ['English', 'Tamil', 'Hindi', 'Telugu', 'Malayalam'];
-const API_URL = 'http://localhost:4000/api';
-
+const API_URL = '/api';
 const SUGGESTED_FEATURES: Record<string, string[]> = {
   'Mobile Application': ['User sign-in & profile', 'Personalized home feed', 'Push notifications', 'Admin dashboard'],
   'Web Application': ['Responsive portal', 'Search & filtering', 'Role-based access', 'Analytics dashboard'],
