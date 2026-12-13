@@ -22,7 +22,7 @@ interface PreviousDesign {
 }
 
 const safeFileName = (name: string) => name.replace(/[^a-zA-Z0-9._-]/g, '_');
-const API_URL = (import.meta.env.VITE_API_URL as string | undefined) || 'http://localhost:4000/api';
+const API_URL = (import.meta.env.VITE_API_URL as string | undefined) || '/api';
 
 export const PreviousDesignsPage: React.FC = () => {
   const { projects, role, user, reuseDesignViaApi, submitDeliverable } = useApp();
