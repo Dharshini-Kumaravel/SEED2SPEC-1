@@ -14,7 +14,7 @@ import {
 import { useApp } from '../context/AppContext';
 import type { ProjectInvitation } from '../types';
 
-const API_URL = 'http://localhost:4000/api';
+const API_URL = '/api';
 
 interface InvitePreview {
   invitationId?: string;
