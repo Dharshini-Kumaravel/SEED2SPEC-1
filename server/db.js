@@ -2,7 +2,9 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const DB_PATH = path.join(__dirname, 'db.json');
+const DB_PATH = process.env.VERCEL
+  ? '/tmp/db.json'
+  : path.join(__dirname, 'db.json');
 
 function hashPassword(password) {
   const salt = process.env.AUTH_SALT || 'seed2spec_prod_salt';
