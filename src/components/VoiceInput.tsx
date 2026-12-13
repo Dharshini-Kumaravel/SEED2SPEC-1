@@ -3,7 +3,7 @@ import { Loader2, Mic, MicOff, Volume2 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { SPEECH_LANG_CODES, TRANSLATIONS, type AppLanguage } from '../i18n/translations';
 
-const API_URL = (import.meta.env.VITE_API_URL as string | undefined) || 'http://localhost:4000/api';
+const API_URL = (import.meta.env.VITE_API_URL as string | undefined) || '/api';
 
 interface SpeechRecognitionAlternative {
   transcript: string;
